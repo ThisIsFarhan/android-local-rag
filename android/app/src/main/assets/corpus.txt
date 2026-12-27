@@ -1,0 +1,13 @@
+At 02:14 AM, the remote weather station on Ridge Seven stopped transmitting barometric pressure readings over the LoRa radio link. The last packet showed a sudden drop to 982 hPa, followed by three corrupted checksum frames and complete silence.
+
+Dr. Elena Vance pulled the telemetry logs on her laptop inside the base camp tent. She noticed the battery voltage had been dipping steeply every forty minutes, right when the heated anemometer attempted to clear freezing sleet from its spinning cups.
+
+By dawn, the storm subsided enough for Tariq to hike the two kilometers up the north switchback carrying a multimeter, spare lithium cells, and a portable soldering iron. The wind was still biting cold, whistling through the guy wires of the aluminum tower.
+
+Opening the weatherproof enclosure, Tariq immediately spotted frost inside the rubber gasket seal. Condensation had crept down the coaxial antenna cable and pooled around the main power regulator board, bridging two pins near the voltage capacitor.
+
+A quick continuity test confirmed the regulator capacitor was shorted to ground, draining the battery pack in minutes instead of keeping it alive for a week. Meanwhile, the actual radio transceiver and microcontroller were completely undamaged and dry.
+
+Tariq replaced the damaged capacitor, dried the enclosure with silica packets, and re-sealed the gasket with silicone grease. Before climbing down, he wrapped the coaxial cable in a tight drip loop so future meltwater would run away from the box rather than into it.
+
+Back at base camp, the dashboard lit up green again at 09:30 AM. The anemometer spun smoothly, the battery held steady at 4.1 volts, and the Ridge Seven station resumed sending clean barometric packets every five minutes.
