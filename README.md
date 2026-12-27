@@ -161,4 +161,4 @@ git clone --recurse-submodules https://github.com/ThisIsFarhan/android-local-rag
 
 ## Credits
 
-Built on [llama.cpp](https://github.com/ggml-org/llama.cpp) (MIT licence). Developed with help from AI tools.
+Built on [llama.cpp](https://github.com/ggml-org/llama.cpp) (MIT licence).
