@@ -10,7 +10,7 @@ It is built on the [`examples/llama.android`](https://github.com/ggml-org/llama.
 2. BM25 searches the documents and picks up to 3 matching chunks.
 3. The app puts those chunks and your question into one prompt.
 4. The model writes an answer on the phone.
-5. The app shows the answer, the chunks it used and performance numbers.
+5. The app shows the answer and the performance numbers.
 
 This pattern is called **RAG** (retrieval-augmented generation): look things up first, then answer.
 
